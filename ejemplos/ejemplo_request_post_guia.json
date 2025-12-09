@@ -1,0 +1,36 @@
+{
+    "hotel_id": "UUID-DEL-HOTEL-AQUI",
+    "numero_guia": "GUI-2024-DEMO-001",
+    "fecha_recepcion": "2024-01-20 10:00:00",
+    "fecha_entrega_prometida": "2024-01-22 18:00:00",
+    "estado_actual": "registrado",
+    "tipo_servicio": "normal",
+    "peso_total_kg": 12.5,
+    "complejidad_estimada": "media",
+    "prioridad_cliente": "alta",
+    "observaciones": "Guía de prueba para demo",
+    "usuario_registro": "demo_user",
+    "detalles": [
+        {
+            "tipo_prenda": "sabana_doble",
+            "cantidad": 10,
+            "estado_prenda": "optimo",
+            "tiempo_procesamiento_min": 45,
+            "complejidad_prenda": "media"
+        },
+        {
+            "tipo_prenda": "toalla_banio",
+            "cantidad": 20,
+            "estado_prenda": "optimo",
+            "tiempo_procesamiento_min": 30,
+            "complejidad_prenda": "baja"
+        },
+        {
+            "tipo_prenda": "funda_almohada",
+            "cantidad": 15,
+            "estado_prenda": "manchado",
+            "tiempo_procesamiento_min": 25,
+            "complejidad_prenda": "baja"
+        }
+    ]
+}

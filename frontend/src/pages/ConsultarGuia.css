@@ -1,0 +1,427 @@
+.consultar-guia h2 {
+    margin-bottom: 2rem;
+    color: #1f2937;
+}
+
+.search-container {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.error-message {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.guia-detalle {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.guia-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.estado-badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.estado-recepcion {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.estado-clasificacion {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.estado-lavado {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.estado-secado {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.estado-planchado {
+    background: #fce7f3;
+    color: #9f1239;
+}
+
+.estado-control_calidad {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.estado-empaquetado {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.estado-despacho {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.estado-entrega {
+    background: #10b981;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.estado-incidencia {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.guia-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.info-item label {
+    font-weight: 600;
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.info-item span {
+    color: #1f2937;
+    font-size: 1rem;
+}
+
+.cluster-info {
+    background: #f5f7fa;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #667eea;
+}
+
+.detalles-section,
+.eventos-section {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 2px solid #e5e7eb;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.data-table th {
+    background: #f5f7fa;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.data-table tr:hover {
+    background: #f5f7fa;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.eventos-timeline {
+    margin-top: 1rem;
+}
+
+.evento-item {
+    background: #f5f7fa;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #667eea;
+}
+
+.evento-fecha {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.evento-cambio {
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.evento-obs {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+.evento-user {
+    color: #6b7280;
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/* Workflow Visual Styles */
+.workflow-section {
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #f9fafb;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.workflow-section h4 {
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+}
+
+.workflow-timeline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    position: relative;
+}
+
+.workflow-step-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 100px;
+}
+
+.workflow-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 100px;
+}
+
+.workflow-step.completado {
+    background: #d1fae5;
+    border: 2px solid #10b981;
+}
+
+.workflow-step.actual {
+    background: #dbeafe;
+    border: 2px solid #3b82f6;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+    transform: scale(1.05);
+}
+
+.workflow-step.pendiente {
+    background: #f3f4f6;
+    border: 2px solid #d1d5db;
+    opacity: 0.6;
+}
+
+.workflow-step-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.workflow-step.completado .workflow-step-icon {
+    background: #10b981;
+    color: white;
+}
+
+.workflow-step.actual .workflow-step-icon {
+    background: #3b82f6;
+    color: white;
+    animation: pulse 2s infinite;
+}
+
+.workflow-step.pendiente .workflow-step-icon {
+    background: #9ca3af;
+    color: white;
+}
+
+.workflow-step-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    color: #1f2937;
+    word-break: break-word;
+}
+
+.workflow-connector {
+    flex: 1;
+    height: 3px;
+    background: #d1d5db;
+    margin: 0 0.5rem;
+    min-width: 20px;
+}
+
+.workflow-connector.completado {
+    background: #10b981;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.incidencia-alert {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    color: #991b1b;
+    font-weight: 500;
+}
+
+/* Cambiar Estado Section */
+.cambiar-estado-section {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.cambiar-estado-section h4 {
+    margin-bottom: 1rem;
+    color: #1f2937;
+}
+
+.cambiar-estado-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cambiar-estado-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cambiar-estado-form label {
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.875rem;
+}
+
+.cambiar-estado-form select,
+.cambiar-estado-form textarea {
+    padding: 0.75rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.cambiar-estado-form select:focus,
+.cambiar-estado-form textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.cambiar-estado-form select:disabled,
+.cambiar-estado-form textarea:disabled {
+    background: #f3f4f6;
+    cursor: not-allowed;
+}
+
+.estado-anterior {
+    color: #6b7280;
+    text-decoration: line-through;
+}
+
+.estado-nuevo {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.flecha {
+    margin: 0 0.5rem;
+    color: #3b82f6;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .workflow-timeline {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .workflow-step-container {
+        flex-direction: column;
+    }
+    
+    .workflow-connector {
+        width: 3px;
+        height: 30px;
+        margin: 0.5rem 0;
+    }
+    
+    .workflow-step {
+        width: 100%;
+    }
+}
